@@ -5,6 +5,7 @@ of PMT voltage divider effects on neutrongamma discrimination
 * [Design of the photomultiplier bases for the surface detectors of the Pierre Auger Observatory
 ](http://hal.in2p3.fr/file/index/docid/13554/filename/democrite-00009946.pdf)
 * [Photomultiplier Tubes Construction and Operating Characteristics Connections to External Circuits](https://wwwmu.mpp.mpg.de/docs/pmtconstruct.pdf)
+* [Photomultiplier tube basics](https://psec.uchicago.edu/library/photomultipliers/Photonis_PMT_basics.pdf)
 
 # Circuit considerations
 * [Peak detector](https://sound-au.com/appnotes/an014.htm)
