@@ -6,3 +6,4 @@ of PMT voltage divider effects on neutrongamma discrimination
 ](http://hal.in2p3.fr/file/index/docid/13554/filename/democrite-00009946.pdf)
 # Circuit considerations
 * [Peak detector](https://sound-au.com/appnotes/an014.htm)
+*[Photomultiplier Tubes Construction and Operating Characteristics Connections to External Circuits](https://wwwmu.mpp.mpg.de/docs/pmtconstruct.pdf)
