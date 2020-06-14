@@ -9,3 +9,4 @@ of PMT voltage divider effects on neutrongamma discrimination
 
 # Circuit considerations
 * [Peak detector](https://sound-au.com/appnotes/an014.htm)
+* [Introduction to Amplifiers](https://www.ortec-online.com/-/media/ametekortec/other/amplifier-introduction.pdf?la=en)
