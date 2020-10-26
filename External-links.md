@@ -10,3 +10,7 @@ of PMT voltage divider effects on neutrongamma discrimination
 # Circuit considerations
 * [Peak detector](https://sound-au.com/appnotes/an014.htm)
 * [Introduction to Amplifiers](https://www.ortec-online.com/-/media/ametekortec/other/amplifier-introduction.pdf?la=en)
+
+# 3D Modeling using KiCad, OpenSCAD and Blender
+* [From KiCAD to Blender](https://braincoke.fr/blog/2020/04/from-ki-cad-to-blender/#getting-the-3d-model)
+* [[French] Dessiner en 3D facilement avec OpenSCAD et Blender](http://www.bloguelinux.ca/dessiner-en-3d-facilement-avec-openscad-et-blender/)
